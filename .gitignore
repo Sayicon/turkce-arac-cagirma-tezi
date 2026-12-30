@@ -1,0 +1,66 @@
+# Ortam
+.venv/
+.venv-egitim/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Model ağırlıkları ve eğitim çıktıları (büyük; HF/Drive'da tutulur)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+checkpoints/
+models/
+
+# Anahtar hiçbir dosyaya yazılmaz; yine de emniyet
+.env
+*.key
+
+# Üretim çıktıları (büyük, yeniden üretilebilir). Elle kontrol örneklemleri ve
+# tur raporları git'e girer, ham API yanıtları ve kota logları girmez.
+runs/*/raw/
+runs/*/api_log.jsonl
+data/bulk/
+data/dis/
+*.egg-info/
+runs/*/etiket/anahtar.json
+runs/*/judge_api_log.jsonl
+runs/*.log
+kaggle/yukle/
+
+# Yalnız yerel belgeler, deney günlükleri, büyük veriler
+.env.*
+!.env.example
+*.pem
+*.pth
+*.ckpt
+*.onnx
+*.parquet
+*.zip
+*.tar*
+*.bundle
+.ipynb_checkpoints/
+Raporlar/
+TUBITAK-2209A/
+data/massive/*.jsonl
+data/massive/*.csv
+data/kor_test/*.jsonl
+data/kor_test/insan_dogrulama_150.md
+data/kor_test_duman/
+runs/**/*.json*
+runs/**/*.log
+runs/**/*.csv
+runs/**/ornekleme.md
+runs/**/ornekler.md
+runs/taban/_bozuk_eszamanli/
+# Dışa aktarım ve ölçüm testlerinin küçük sabit girdileri
+!runs/smoke3/final.jsonl
+!runs/smoke3d/final.jsonl

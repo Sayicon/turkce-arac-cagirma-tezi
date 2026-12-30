@@ -1,0 +1,26 @@
+{
+  "yazar_model": "anthropic/claude-haiku-5.5",
+  "yargic_model": "deepseek/deepseek-v4.1-flash-1214",
+  "ana_sayi": 600,
+  "repair_sayi": 100,
+  "gruplar": {
+    "CALL": 240,
+    "ASK": 180,
+    "ABSTAIN": 180
+  },
+  "insan_dogrulama": {
+    "CALL": 50,
+    "ASK": 50,
+    "ABSTAIN": 50
+  },
+  "yargic_dagilim": {
+    "iyi": 600
+  },
+  "toplam_harcama_usd": 0.002466,
+  "sha256": {
+    "kor_test_v1.jsonl": "3c46725a5d11d816725a2cf73e29bd556d2a6660eb4ad7ae2e12dedd0746f113",
+    "kor_repair_v1.jsonl": "128c281a17121741ad4687d3b96e5740117f311e4b49c51f13697f704f8a881d",
+    "insan_dogrulama_150.md": "467198337ceff5299ed8f464d6a003b26ecf90f99baae11419be738799391d1d"
+  },
+  "zaman": "2026-12-27T16:51:42+0300"
+}
